@@ -14,6 +14,7 @@ Work Email                                : [Team 5](samplemailforteam5@gmail.co
 * UBF – _Updated When Feature Is Engaged_
 * WIP – _Work In Progress_
 * FTE - _Feature To Be Enhanced_
+* UATE - _Updated At The End_
 
 # Project Description
 
@@ -21,7 +22,7 @@ In today’s fast-paced digital world, billions of emails are generated daily, o
 
 [View the Problem Statement (TBU)](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/blob/main/Team%205%20Info/Problem%20Statement%20and%20Hypothesis.txt)
 
-## Meet the Team
+# Meet the Team
 > 
 <img src="https://github.com/user-attachments/assets/5ef4dbe9-ad8b-445c-90ae-0d9bb7d131e2" alt="Purushotham Kalangi" width="150">
     <p><strong>Purushotham Kalangi (Piyush)</strong><br><i>Developer</i><br><a href="mailto:piyush118k@gmail.com">Email Piyush</a> | <a href="pk97681n@pace.edu">Pace Institution Mail</a></p>
@@ -31,7 +32,30 @@ In today’s fast-paced digital world, billions of emails are generated daily, o
     <p><strong>Rakesh Kuchipudi</strong><br><i>Research and Development<i><br><a href="mailto:kuchipudirakesh0920@gmail.com">Email Rakesh</a>
 | <a href="rk24434n@pace.edu">Pace Institution Mail</a></p>
 
-## Project Design
+# Project Design
+
+### Initial Blueprint
+
+TBU 
+
+### Final Visual Outcome
+
+UATE
+
+# Tech Stack
+
+### Programming Languages
+
+TBA
+
+### Algorithms
+
+TBA
+
+### Tools
+
+TBA
+
 
  
 
