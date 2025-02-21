@@ -22,6 +22,22 @@ In today’s fast-paced digital world, billions of emails are generated daily, o
 [View the Problem Statement (TBU)](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/blob/main/Team%205%20Info/Problem%20Statement%20and%20Hypothesis.txt)
 
 ## Meet the Team
+> 
+<img src="https://github.com/user-attachments/assets/5ef4dbe9-ad8b-445c-90ae-0d9bb7d131e2" alt="Purushotham Kalangi" width="150">
+    <p><strong>Purushotham Kalangi (Piyush)</strong><br><i>Developer</i><br><a href="mailto:piyush118k@gmail.com">Email Piyush</a> | <a href="pk97681n@pace.edu">Pace Institution Mail</a></p>
+<img src="https://github.com/user-attachments/assets/7bb99dc5-3e0e-44a0-ba3d-32cb9c1caec8" alt="Sathvik Samineni" width="150">
+    <p><strong>Sathvik Samineni</strong><br><italic><i><b>Team Lead/Admin</b></i><br><a href="mailto:sathviksamineni798@gmail.com">Email Sathvik</a> | <a href="ss63111n@pace.edu">Pace Institution Mail</a></p>
+<img src="https://github.com/user-attachments/assets/cb288509-ee04-4010-b67f-4eda7213f6ca" alt="Rakesh Kuchipudi" width="150">
+    <p><strong>Rakesh Kuchipudi</strong><br><i>Research and Development<i><br><a href="mailto:kuchipudirakesh0920@gmail.com">Email Rakesh</a>
+| <a href="rk24434n@pace.edu">Pace Institution Mail</a></p>
+
+## Project Design
+
+ 
+
+
+
+
 
 
 
