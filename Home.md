@@ -1,1 +1,29 @@
-Welcome to the CS691-Spring2025-Team5 wiki!
+# Smart Mail Mentor — Pace University Capstone Project
+
+<img width ="250" height ="150" src="https://github.com/user-attachments/assets/2e76c417-d9af-47e6-bdc0-3cbd2807f4ab">
+
+</br>
+
+
+Project Source Code/File Dependencies     : TBA
+
+Work Email                                : [Team 5](samplemailforteam5@gmail.com)
+
+**Acronym Reference List**
+* TBU – _To Be Updated_
+* UBF – _Updated When Feature Is Engaged_
+* WIP – _Work In Progress_
+* FTE - _Feature To Be Enhanced_
+
+# Project Description
+
+In today’s fast-paced digital world, billions of emails are generated daily, overwhelming individuals across all sectors. With inboxes flooded by promotional, spam, action-required, and follow-up emails, the risk of missing critical messages is high. Existing email management tools often fail to adapt to individual user priorities and preferences, making manual organization and extraction of key information time-consuming. To address this, we propose an AI-powered email summarization and organization feature. Leveraging natural language processing, this tool summarizes emails within customizable time frames (daily, weekly, or monthly), identifies deadlines, events, and meetings, and can automatically add them to calendars. Additionally, it categorizes and prioritizes emails based on user preferences and past behavior, streamlining email management and enhancing productivity.
+
+[View the Problem Statement (TBU)](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/blob/main/Team%205%20Info/Problem%20Statement%20and%20Hypothesis.txt)
+
+## Meet the Team
+
+
+
+
+
