@@ -56,6 +56,25 @@ TBA
 
 TBA
 
+## Installation Manual
+
+>  Sequence of Instructions Guide (UATE post-deployment)
+
+## User Manual
+
+> Operating Manual (TBU)
+
+## Smart Mail Mentor Technical Paper
+
+> Click to view the progress (TBU)
+
+# CS691 - Spring 2024 Deliverables
+
+## Sprint Status
+
+
+
+
 
  
 
