@@ -72,19 +72,19 @@ TBA
 
 ## Sprint Status
 
-### Sprint 1
+### Sprint 1    : ⏲️ (1/30/2025 - 2/12/2025)
 
 [Sprint Planning Document](URL)   |  [Sprint Deliverable Presentation Slides](URL)
 
 [View Project Structure (Source Code)](URL)
 
-### Sprint 2
+### Sprint 2    : ⏲️ (2/13/2025 - 2/26/2025)
 
 [Sprint Planning Document](URL)   |  [Sprint Deliverable Presentation Slides](URL)
 
 [Sprint Increment](URL)
 
-### Sprint 3
+### Sprint 3   : ⏲️ (2/27/2025 - 3/12/2025)
 
 [Sprint Planning Document](URL)   |  [Sprint Deliverable Presentation Slides](URL)
 
