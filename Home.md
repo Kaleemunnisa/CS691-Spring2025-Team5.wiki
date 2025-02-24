@@ -76,7 +76,7 @@ TBA
 
 [Sprint Planning Document](URL)   |  [Sprint Deliverable Presentation Slides](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/main/Documents/Sprint%201)
 
-[View Project Structure (Source Code)](URL)
+[View Project Structure (Source Code)](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/master)
 
 ### Sprint 2    : ⏲️ (2/13/2025 - 2/26/2025)
 
