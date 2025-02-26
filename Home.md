@@ -49,6 +49,9 @@ UATE
 
 Python and Java Script and HTML&CSS 
 ![image](https://github.com/user-attachments/assets/aa3c6cd5-d8a0-4b96-aea0-6ecabd1dcb74)
+![image](https://github.com/user-attachments/assets/1542225d-6e98-476e-9e12-afa6ec54d5fa)
+![image](https://github.com/user-attachments/assets/1621789f-861f-4c56-a7ad-61b77faab8d5)
+
 
 
 
