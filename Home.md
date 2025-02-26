@@ -46,15 +46,15 @@ UATE
 
 ### Programming Languages
 
-TBA
+Python and Java Script and HTML&CSS
 
 ### Algorithms
 
-TBA
+Natural Language Processing and Machine Learning
 
 ### Tools
 
-TBA
+NLP Libraries and Machine Leraning Frameworks  and Email Handling & APIs and Database  and Version control & Deployment 
 
 ## Installation Manual
 
