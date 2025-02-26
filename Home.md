@@ -43,11 +43,12 @@ TBU
 UATE
 
 # Tech Stack
-![WhatsApp Image 2022-03-10 at 3 38 58 PM](https://github.com/user-attachments/assets/a559657b-a1db-4062-87ff-80bfcc839520)
+
 
 ### Programming Languages
 
 Python and Java Script and HTML&CSS 
+![image](https://github.com/user-attachments/assets/aa3c6cd5-d8a0-4b96-aea0-6ecabd1dcb74)
 
 
 
