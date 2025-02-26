@@ -57,11 +57,20 @@ UATE
 
 ### Algorithms
 
-Natural Language Processing and Machine Learning
+
+![image](https://github.com/user-attachments/assets/8e25fd5e-fe93-4c6e-b538-da6bd752d1b5)
+![image](https://github.com/user-attachments/assets/9adfcd48-30d7-4de8-b69f-9308b96086fc)
+
 
 ### Tools
 
-NLP Libraries and Machine Leraning Frameworks  and Email Handling & APIs and Database  and Version control & Deployment 
+
+![image](https://github.com/user-attachments/assets/ac5b947b-82c9-4260-953a-ab3340f70585)
+![image](https://github.com/user-attachments/assets/d385754b-cfd7-4983-afbe-60f760d0e8c5)
+![image](https://github.com/user-attachments/assets/922bebb0-bf7a-410b-9a91-16f1172b8487)
+![image](https://github.com/user-attachments/assets/1d2ceb7e-a89c-466b-b742-3ed7e7be2cfb)
+![image](https://github.com/user-attachments/assets/674939f0-dc13-49ec-8916-76d139c3dd15)
+
 
 ## Installation Manual
 
