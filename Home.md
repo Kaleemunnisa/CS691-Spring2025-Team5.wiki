@@ -94,7 +94,7 @@ UATE
 
 [View Project Structure (Source Code)](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/master)
 
-Documents/Sprint 1
+https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/0f2613b91900e3c49d862480032c592fc80eff95/Documents/Sprint%201
 
 ### Sprint 2    : ⏲️ (2/13/2025 - 2/26/2025)
 
