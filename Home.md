@@ -101,6 +101,7 @@ https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/0f2613b91900e3c49d86
 [Sprint Planning Document](URL)   |  [Sprint Deliverable Presentation Slides](URL)
 
 [Sprint Increment](URL)
+https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/0f2613b91900e3c49d862480032c592fc80eff95/Documents/Sprint%202
 
 ### Sprint 3   : ⏲️ (2/27/2025 - 3/12/2025)
 
