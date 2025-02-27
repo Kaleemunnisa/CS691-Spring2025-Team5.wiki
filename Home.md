@@ -101,7 +101,7 @@ UBF (We are still in the process of finalizing the NLP models for the project an
 
 [Sprint Planning Document](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/main/Documents/Sprint%202)   |  [Sprint Deliverable Presentation Slides](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/main/Documents/Sprint%202)
 
-[Sprint Increment](URL)
+[Sprint Increment](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/main/Documents/Literature%20Survey)
 
 
 ### Sprint 3   : ⏲️ (2/27/2025 - 3/12/2025)
