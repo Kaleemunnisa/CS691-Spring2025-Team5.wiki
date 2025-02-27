@@ -97,7 +97,7 @@ UATE
 
 ### Sprint 2    : ⏲️ (2/13/2025 - 2/26/2025)
 
-[Sprint Planning Document](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/0f2613b91900e3c49d862480032c592fc80eff95/Documents/Sprint%202)   |  [Sprint Deliverable Presentation Slides](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/main/Documents/Sprint%202)
+[Sprint Planning Document](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/main/Documents/Sprint%202)   |  [Sprint Deliverable Presentation Slides](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/main/Documents/Sprint%202)
 
 [Sprint Increment](URL)
 
