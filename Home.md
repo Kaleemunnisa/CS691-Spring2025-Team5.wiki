@@ -90,18 +90,17 @@ UATE
 
 ### Sprint 1    : ⏲️ (1/30/2025 - 2/12/2025)
 
-[Sprint Planning Document](URL)   |  [Sprint Deliverable Presentation Slides](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/main/Documents/Sprint%201)
+[Sprint Planning Document](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/0f2613b91900e3c49d862480032c592fc80eff95/Documents/Sprint%201)   |  [Sprint Deliverable Presentation Slides](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/main/Documents/Sprint%201)
 
 [View Project Structure (Source Code)](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/master)
 
-https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/0f2613b91900e3c49d862480032c592fc80eff95/Documents/Sprint%201
 
 ### Sprint 2    : ⏲️ (2/13/2025 - 2/26/2025)
 
-[Sprint Planning Document](URL)   |  [Sprint Deliverable Presentation Slides](URL)
+[Sprint Planning Document](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/0f2613b91900e3c49d862480032c592fc80eff95/Documents/Sprint%202)   |  [Sprint Deliverable Presentation Slides](URL)
 
 [Sprint Increment](URL)
-https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/0f2613b91900e3c49d862480032c592fc80eff95/Documents/Sprint%202
+
 
 ### Sprint 3   : ⏲️ (2/27/2025 - 3/12/2025)
 
