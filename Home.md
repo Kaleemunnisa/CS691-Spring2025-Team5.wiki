@@ -94,6 +94,8 @@ UATE
 
 [View Project Structure (Source Code)](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/master)
 
+Documents/Sprint 1
+
 ### Sprint 2    : ⏲️ (2/13/2025 - 2/26/2025)
 
 [Sprint Planning Document](URL)   |  [Sprint Deliverable Presentation Slides](URL)
