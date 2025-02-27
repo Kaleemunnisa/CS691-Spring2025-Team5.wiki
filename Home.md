@@ -84,7 +84,7 @@ UBF (We are still in the process of finalizing the NLP models for the project an
 
 ## Smart Mail Mentor Technical Paper
 
-> Click to view the progress (TBU)
+> [Click to view the progress](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/main/Documents/Technical%20Paper) (TBU)
 
 # CS691 - Spring 2024 Deliverables
 
