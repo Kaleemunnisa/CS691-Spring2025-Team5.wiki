@@ -106,9 +106,27 @@ UBF (We are still in the process of finalizing the NLP models for the project an
 
 ### Sprint 3   : ⏲️ (2/27/2025 - 3/12/2025)
 
-[Sprint Planning Document](URL)   |  [Sprint Deliverable Presentation Slides](URL)
+[Sprint Planning Document](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/main/Documents/Sprint%202)   |  [Sprint Deliverable Presentation Slides](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/main/Documents/Sprint%202)
 
-[Sprint Increment](URL)
+[Sprint Increment](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/master)
+
+### Sprint 4   : ⏲️ (3/13/2025 - 3/26/2025)
+
+[Sprint Planning Document](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/main/Documents/Sprint%204)   |  [Sprint Deliverable Presentation Slides](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/main/Documents/Sprint%204)
+
+[Sprint Increment](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/master)
+
+### Sprint 5   : ⏲️ (3/27/2025 - 4/09/2025)
+
+[Sprint Planning Document](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/main/Documents/Sprint%205)   |  [Sprint Deliverable Presentation Slides](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/main/Documents/Sprint%205)
+
+[Sprint Increment](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/master)
+
+### Sprint 6   : ⏲️ (4/10/2025 - 4/23/2025)
+
+[Sprint Planning Document](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/main/Documents/Sprint%206)   |  [Sprint Deliverable Presentation Slides](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/main/Documents/Sprint%206)
+
+[Sprint Increment](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/master)
 
 
 
