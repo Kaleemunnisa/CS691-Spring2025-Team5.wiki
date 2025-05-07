@@ -128,6 +128,11 @@ UBF (We are still in the process of finalizing the NLP models for the project an
 
 [Sprint Increment](https://github.com/Kaleemunnisa/CS691-Spring2025-Team5/tree/master)
 
+### Deployment Manual to Product 
+file:///C:/Users/kuchi/Downloads/Project%20Deployment%20Manual.pdf
+
+
+
 
 
 
